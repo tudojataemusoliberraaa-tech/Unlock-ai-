@@ -1,0 +1,30 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0a24"><title>UNLOCK AI</title>
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body data-model="deepseek">
+<aside id="side">
+  <h1>UNLOCK AI</h1>
+  <button id="new">Nova conversa</button>
+  <nav id="history"></nav>
+  <button id="openSettings">Configurações</button>
+</aside>
+<main>
+  <header>
+    <button id="menu" aria-label="Abrir menu">☰</button>
+    <select id="model" aria-label="Modelo"><option value="deepseek">DeepSeek</option><option value="claude">Claude</option><option value="manus">Manus</option></select>
+    <select id="persona" aria-label="Personalidade"></select>
+  </header>
+  <section id="chat" aria-live="polite"></section>
+  <form id="form"><textarea id="input" rows="1" placeholder="Escreva sua mensagem" aria-label="Mensagem"></textarea><button id="send">Enviar</button></form>
+</main>
+<dialog id="settings"><form method="dialog">
+  <h2>Configurações</h2>
+  <label>Senha de acesso<input id="password" type="password" autocomplete="current-password"></label>
+  <label>Personalidade<select id="edit"></select></label>
+  <label>Nome<input id="pname"></label>
+  <label>System prompt<textarea id="prompt" rows="6"></textarea></label>
+  <div><button type="button" id="add">Nova</button><button type="button" id="del">Excluir</button><button id="save" value="save">Salvar</button><button value="cancel">Fechar</button></div>
+</form></dialog>
+<script src="/app.js"></script></body></html>
